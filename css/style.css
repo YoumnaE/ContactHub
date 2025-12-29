@@ -1,0 +1,134 @@
+body{
+    font-family: 'Inter';
+    background-color: #f7f8fc;
+}
+.bg-main{
+    background-color: #5b36f8;
+}
+.text-main{
+    color: #5b36f8;
+}
+
+.navbar{
+    background-color: white !important;
+}
+
+.w-adj{
+    width: 50px;
+}
+
+.button-main, .button-hover{
+    transition: all 0.25s;
+}
+.button-main:hover{
+    transform: translate(0,-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.fs-7{
+    font-size: 15px;
+}
+.fs-8{
+    font-size: 10px;
+}
+
+.button-hover:hover{
+    background-color: #dadbdd;
+    color: #262e3b;
+    cursor: pointer;
+}
+
+.contact-form{
+    width: 500px;
+    height: 500px;
+}
+
+.modal-dialog{
+    width: 500px !important;
+    height: 650px !important;
+}
+
+.w-avatar{
+    padding: 30px 35px;
+}
+
+.form-control::file-selector-button {
+    background-color: #f3f4f6;
+    color: rgb(61, 59, 76);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.form-control::file-selector-button:hover {
+    background-color: #e5e7eb;
+}
+
+
+.avatar {
+    color: transparent;
+    border: none;
+    width: 130px;
+}
+
+.form-control::placeholder{
+    font-size: 15px;
+    color: #adb0b4;
+}
+
+.no-resize{
+    resize: none;
+}
+
+#exampleModal button{
+    width: 47%;
+}
+
+.modal-footer .bg-main:hover{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    background-color: #5b36f8;
+}
+.modal-footer .bg-light:hover{
+    background-color: #adb0b4 !important;
+}
+
+.modal-dialog {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.avatar-width{
+    width: 60px;
+    height: 60px;
+}
+
+.contact-card-footer .fa-trash:hover, .contact-card-footer .fa-heart:hover, .contact-card-footer .fa-pen:hover, .contact-card-footer .fa-star:hover{
+    transition: all 0.25s;
+}
+.contact-card-footer .fa-trash:hover, .contact-card-footer .fa-heart:hover{
+    color: red !important;
+}
+.contact-card-footer .fa-pen:hover{
+    color: blue !important;
+}
+.contact-card-footer .fa-star:hover{
+    color: rgb(247, 214, 0) !important;
+}
+
+#favoriteData .choose-contact:hover{
+    background-color: #fffbeb;
+    cursor: pointer;
+}
+#favoriteData .choose-contact:hover .button{
+    background-color: #00bc7d !important;
+    color: white !important;
+}
+
+#emergencyData .choose-contact:hover{
+    background-color: #fff1f2;
+    cursor: pointer;
+}
+#emergencyData .choose-contact:hover .button{
+    background-color: #fff1f2 !important;
+    color: white !important;
+}
